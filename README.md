@@ -66,11 +66,6 @@ It focuses on building a strong foundation in programming logic, control structu
 
 ---
 
-## 📜 License
-Available for educational purposes.
-
----
-
 ## 📧 Contact
 - **GitHub**: [@DarshanMathpal](https://github.com/DarshanMathpal)
 - **Repository**: [python-programming-fundamentals](https://github.com/DarshanMathpal/python-programming-fundamentals) 
