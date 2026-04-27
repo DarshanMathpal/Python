@@ -1,5 +1,6 @@
 # Python Programming Fundamentals & Problem Solving
 
+---
 ## 📌 Overview
 This project demonstrates core Python programming fundamentals through practical problem-solving and coding exercises.  
 It focuses on building a strong foundation in programming logic, control structures, and modular code design.
